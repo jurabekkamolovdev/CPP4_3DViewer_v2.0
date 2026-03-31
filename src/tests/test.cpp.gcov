@@ -1,0 +1,3825 @@
+        -:    0:Source:test.cpp
+        -:    1:#include "../controller/viewer_controller.h"
+        -:    2:#include <gtest/gtest.h>
+        -:    3:#include <iostream>
+        4:    4:TEST(Wiewre, VertexTest){
+        1:    5:  s21::Controller controller;
+        1:    6:  s21::Status status = controller.FileParsing("cube.obj");
+        1:    7:  std::cout << status << std::endl;
+       1*:    8:  EXPECT_EQ(s21::Ok, status);
+        1:    9:}
+------------------
+_ZN22Wiewre_VertexTest_TestC2Ev:
+function _ZN22Wiewre_VertexTest_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:    4:TEST(Wiewre, VertexTest){
+call    0 returned 100%
+------------------
+_ZN22Wiewre_VertexTest_TestD0Ev:
+function _ZN22Wiewre_VertexTest_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:    4:TEST(Wiewre, VertexTest){
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN22Wiewre_VertexTest_TestD2Ev:
+function _ZN22Wiewre_VertexTest_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:    4:TEST(Wiewre, VertexTest){
+call    0 returned 100%
+------------------
+_ZN22Wiewre_VertexTest_Test8TestBodyEv:
+function _ZN22Wiewre_VertexTest_Test8TestBodyEv called 1 returned 100% blocks executed 44%
+        1:    4:TEST(Wiewre, VertexTest){
+        1:    5:  s21::Controller controller;
+call    0 returned 100%
+        1:    6:  s21::Status status = controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:    7:  std::cout << status << std::endl;
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+       1*:    8:  EXPECT_EQ(s21::Ok, status);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:    9:}
+call    0 returned 100%
+call    1 never executed
+------------------
+        -:   10:namespace s21 {
+        -:   11:
+        4:   12:TEST(ControllerTest, CenterV) {
+        1:   13:    Controller controller;
+        1:   14:    controller.FileParsing("cube.obj");
+        -:   15:
+        1:   16:    controller.CenterV();
+        -:   17:    
+        1:   18:    auto vertices = controller.getVertices();
+        9:   19:    for (const auto& v : vertices) {
+       8*:   20:      EXPECT_NEAR(v.x, 0.0, 0.5);
+       8*:   21:      EXPECT_NEAR(v.y, 0.0, 0.5);
+       8*:   22:      EXPECT_NEAR(v.z, 0.0, 0.5);
+        -:   23:    }
+        1:   24:}
+------------------
+_ZN3s2127ControllerTest_CenterV_TestC2Ev:
+function _ZN3s2127ControllerTest_CenterV_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:   12:TEST(ControllerTest, CenterV) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_CenterV_TestD0Ev:
+function _ZN3s2127ControllerTest_CenterV_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:   12:TEST(ControllerTest, CenterV) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2127ControllerTest_CenterV_TestD2Ev:
+function _ZN3s2127ControllerTest_CenterV_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:   12:TEST(ControllerTest, CenterV) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_CenterV_Test8TestBodyEv:
+function _ZN3s2127ControllerTest_CenterV_Test8TestBodyEv called 1 returned 100% blocks executed 36%
+        1:   12:TEST(ControllerTest, CenterV) {
+        1:   13:    Controller controller;
+call    0 returned 100%
+        1:   14:    controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        -:   15:
+        1:   16:    controller.CenterV();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        -:   17:    
+        1:   18:    auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        9:   19:    for (const auto& v : vertices) {
+call    0 returned 100%
+call    1 returned 100%
+call    2 returned 100%
+branch  3 taken 89%
+branch  4 taken 11% (fallthrough)
+       8*:   20:      EXPECT_NEAR(v.x, 0.0, 0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       8*:   21:      EXPECT_NEAR(v.y, 0.0, 0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       8*:   22:      EXPECT_NEAR(v.z, 0.0, 0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        -:   23:    }
+        1:   24:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:   25:
+        4:   26:TEST(ControllerTest, MoveX) {
+        1:   27:  Controller controller;
+        1:   28:  controller.FileParsing("cube.obj");
+        1:   29:  controller.MoveX(0.5);
+        1:   30:  auto vertices = controller.getVertices();
+       1*:   31:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+       1*:   32:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+       1*:   33:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+       1*:   34:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+       1*:   35:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+       1*:   36:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+       1*:   37:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+       1*:   38:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+        1:   39:}
+------------------
+_ZN3s2125ControllerTest_MoveX_TestC2Ev:
+function _ZN3s2125ControllerTest_MoveX_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:   26:TEST(ControllerTest, MoveX) {
+call    0 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveX_TestD0Ev:
+function _ZN3s2125ControllerTest_MoveX_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:   26:TEST(ControllerTest, MoveX) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveX_TestD2Ev:
+function _ZN3s2125ControllerTest_MoveX_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:   26:TEST(ControllerTest, MoveX) {
+call    0 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveX_Test8TestBodyEv:
+function _ZN3s2125ControllerTest_MoveX_Test8TestBodyEv called 1 returned 100% blocks executed 25%
+        1:   26:TEST(ControllerTest, MoveX) {
+        1:   27:  Controller controller;
+call    0 returned 100%
+        1:   28:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:   29:  controller.MoveX(0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:   30:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:   31:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   32:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   33:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   34:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   35:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   36:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   37:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   38:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:   39:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:   40:
+        4:   41:TEST(ControllerTest, MoveY) {
+        1:   42:  Controller controller;
+        1:   43:  controller.FileParsing("cube.obj");
+        1:   44:  controller.MoveY(0.5);
+        1:   45:  auto vertices = controller.getVertices();
+       1*:   46:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+       1*:   47:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+       1*:   48:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+       1*:   49:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+       1*:   50:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+       1*:   51:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+       1*:   52:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+       1*:   53:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+        1:   54:}
+------------------
+_ZN3s2125ControllerTest_MoveY_TestC2Ev:
+function _ZN3s2125ControllerTest_MoveY_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:   41:TEST(ControllerTest, MoveY) {
+call    0 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveY_TestD0Ev:
+function _ZN3s2125ControllerTest_MoveY_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:   41:TEST(ControllerTest, MoveY) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveY_TestD2Ev:
+function _ZN3s2125ControllerTest_MoveY_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:   41:TEST(ControllerTest, MoveY) {
+call    0 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveY_Test8TestBodyEv:
+function _ZN3s2125ControllerTest_MoveY_Test8TestBodyEv called 1 returned 100% blocks executed 25%
+        1:   41:TEST(ControllerTest, MoveY) {
+        1:   42:  Controller controller;
+call    0 returned 100%
+        1:   43:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:   44:  controller.MoveY(0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:   45:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:   46:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   47:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   48:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   49:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   50:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   51:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   52:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   53:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:   54:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:   55:
+        4:   56:TEST(ControllerTest, MoveZ) {
+        1:   57:  Controller controller;
+        1:   58:  controller.FileParsing("cube.obj");
+        1:   59:  controller.MoveZ(0.5);
+        1:   60:  auto vertices = controller.getVertices();
+       1*:   61:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+       1*:   62:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+       1*:   63:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+       1*:   64:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+       1*:   65:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+       1*:   66:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+       1*:   67:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+       1*:   68:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+        1:   69:}
+------------------
+_ZN3s2125ControllerTest_MoveZ_TestC2Ev:
+function _ZN3s2125ControllerTest_MoveZ_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:   56:TEST(ControllerTest, MoveZ) {
+call    0 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveZ_TestD0Ev:
+function _ZN3s2125ControllerTest_MoveZ_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:   56:TEST(ControllerTest, MoveZ) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveZ_TestD2Ev:
+function _ZN3s2125ControllerTest_MoveZ_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:   56:TEST(ControllerTest, MoveZ) {
+call    0 returned 100%
+------------------
+_ZN3s2125ControllerTest_MoveZ_Test8TestBodyEv:
+function _ZN3s2125ControllerTest_MoveZ_Test8TestBodyEv called 1 returned 100% blocks executed 25%
+        1:   56:TEST(ControllerTest, MoveZ) {
+        1:   57:  Controller controller;
+call    0 returned 100%
+        1:   58:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:   59:  controller.MoveZ(0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:   60:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:   61:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   62:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   63:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   64:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   65:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   66:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   67:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   68:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:   69:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:   70:
+        4:   71:TEST(ControllerTest, RotateX) {
+        1:   72:  Controller controller;
+        1:   73:  controller.FileParsing("cube.obj");
+        1:   74:  controller.RotateX(0);
+        1:   75:  auto vertices = controller.getVertices();
+       1*:   76:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+       1*:   77:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+       1*:   78:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+       1*:   79:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+       1*:   80:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+       1*:   81:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+       1*:   82:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+       1*:   83:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+       1*:   84:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+       1*:   85:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+       1*:   86:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+       1*:   87:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+       1*:   88:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+       1*:   89:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+       1*:   90:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+       1*:   91:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+        1:   92:}
+------------------
+_ZN3s2127ControllerTest_RotateX_TestC2Ev:
+function _ZN3s2127ControllerTest_RotateX_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:   71:TEST(ControllerTest, RotateX) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateX_TestD0Ev:
+function _ZN3s2127ControllerTest_RotateX_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:   71:TEST(ControllerTest, RotateX) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateX_TestD2Ev:
+function _ZN3s2127ControllerTest_RotateX_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:   71:TEST(ControllerTest, RotateX) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateX_Test8TestBodyEv:
+function _ZN3s2127ControllerTest_RotateX_Test8TestBodyEv called 1 returned 100% blocks executed 23%
+        1:   71:TEST(ControllerTest, RotateX) {
+        1:   72:  Controller controller;
+call    0 returned 100%
+        1:   73:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:   74:  controller.RotateX(0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:   75:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:   76:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   77:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   78:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   79:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   80:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   81:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   82:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   83:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   84:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   85:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   86:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   87:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   88:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   89:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   90:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:   91:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:   92:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:   93:
+        4:   94:TEST(ControllerTest, RotateX1) {
+        1:   95:  Controller controller;
+        1:   96:  controller.FileParsing("cube.obj");
+        1:   97:  controller.RotateX(90);
+        1:   98:  auto vertices = controller.getVertices();
+       1*:   99:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+       1*:  100:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+       1*:  101:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+       1*:  102:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+       1*:  103:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+       1*:  104:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+       1*:  105:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+       1*:  106:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+       1*:  107:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+       1*:  108:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+       1*:  109:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+       1*:  110:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+       1*:  111:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+       1*:  112:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+       1*:  113:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+       1*:  114:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+        1:  115:}
+------------------
+_ZN3s2128ControllerTest_RotateX1_TestC2Ev:
+function _ZN3s2128ControllerTest_RotateX1_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:   94:TEST(ControllerTest, RotateX1) {
+call    0 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateX1_TestD0Ev:
+function _ZN3s2128ControllerTest_RotateX1_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:   94:TEST(ControllerTest, RotateX1) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateX1_TestD2Ev:
+function _ZN3s2128ControllerTest_RotateX1_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:   94:TEST(ControllerTest, RotateX1) {
+call    0 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateX1_Test8TestBodyEv:
+function _ZN3s2128ControllerTest_RotateX1_Test8TestBodyEv called 1 returned 100% blocks executed 23%
+        1:   94:TEST(ControllerTest, RotateX1) {
+        1:   95:  Controller controller;
+call    0 returned 100%
+        1:   96:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:   97:  controller.RotateX(90);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:   98:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:   99:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  100:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  101:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  102:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  103:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  104:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  105:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  106:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  107:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  108:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  109:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  110:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  111:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  112:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  113:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  114:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:  115:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:  116:
+        4:  117:TEST(ControllerTest, RotateY) {
+        1:  118:  Controller controller;
+        1:  119:  controller.FileParsing("cube.obj");
+        1:  120:  controller.RotateX(0);
+        1:  121:  auto vertices = controller.getVertices();
+       1*:  122:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+       1*:  123:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+       1*:  124:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+       1*:  125:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+       1*:  126:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+       1*:  127:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+       1*:  128:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+       1*:  129:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+       1*:  130:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+       1*:  131:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+       1*:  132:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+       1*:  133:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+       1*:  134:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+       1*:  135:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+       1*:  136:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+       1*:  137:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+        1:  138:}
+------------------
+_ZN3s2127ControllerTest_RotateY_TestC2Ev:
+function _ZN3s2127ControllerTest_RotateY_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  117:TEST(ControllerTest, RotateY) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateY_TestD0Ev:
+function _ZN3s2127ControllerTest_RotateY_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  117:TEST(ControllerTest, RotateY) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateY_TestD2Ev:
+function _ZN3s2127ControllerTest_RotateY_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  117:TEST(ControllerTest, RotateY) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateY_Test8TestBodyEv:
+function _ZN3s2127ControllerTest_RotateY_Test8TestBodyEv called 1 returned 100% blocks executed 23%
+        1:  117:TEST(ControllerTest, RotateY) {
+        1:  118:  Controller controller;
+call    0 returned 100%
+        1:  119:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  120:  controller.RotateX(0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  121:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:  122:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  123:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  124:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  125:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  126:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  127:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  128:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  129:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  130:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  131:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  132:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  133:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  134:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  135:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  136:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  137:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:  138:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:  139:
+        4:  140:TEST(ControllerTest, RotateY1) {
+        1:  141:  Controller controller;
+        1:  142:  controller.FileParsing("cube.obj");
+        1:  143:  controller.RotateY(90);
+        1:  144:  auto vertices = controller.getVertices();
+        -:  145:
+       1*:  146:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+       1*:  147:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+       1*:  148:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+       1*:  149:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+       1*:  150:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+       1*:  151:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+       1*:  152:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+       1*:  153:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+       1*:  154:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+       1*:  155:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+       1*:  156:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+       1*:  157:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+       1*:  158:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+       1*:  159:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+       1*:  160:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+       1*:  161:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+        1:  162:}
+------------------
+_ZN3s2128ControllerTest_RotateY1_TestC2Ev:
+function _ZN3s2128ControllerTest_RotateY1_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  140:TEST(ControllerTest, RotateY1) {
+call    0 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateY1_TestD0Ev:
+function _ZN3s2128ControllerTest_RotateY1_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  140:TEST(ControllerTest, RotateY1) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateY1_TestD2Ev:
+function _ZN3s2128ControllerTest_RotateY1_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  140:TEST(ControllerTest, RotateY1) {
+call    0 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateY1_Test8TestBodyEv:
+function _ZN3s2128ControllerTest_RotateY1_Test8TestBodyEv called 1 returned 100% blocks executed 23%
+        1:  140:TEST(ControllerTest, RotateY1) {
+        1:  141:  Controller controller;
+call    0 returned 100%
+        1:  142:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  143:  controller.RotateY(90);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  144:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        -:  145:
+       1*:  146:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  147:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  148:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  149:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  150:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  151:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  152:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  153:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  154:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  155:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  156:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  157:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  158:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  159:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  160:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  161:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:  162:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:  163:
+        4:  164:TEST(ControllerTest, RotateZ) {
+        1:  165:  Controller controller;
+        1:  166:  controller.FileParsing("cube.obj");
+        1:  167:  controller.RotateZ(90);
+        1:  168:  auto vertices = controller.getVertices();
+        -:  169:
+       1*:  170:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+       1*:  171:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+       1*:  172:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+       1*:  173:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+       1*:  174:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+       1*:  175:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+       1*:  176:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+       1*:  177:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+       1*:  178:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+       1*:  179:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+       1*:  180:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+       1*:  181:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+       1*:  182:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+       1*:  183:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+       1*:  184:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+       1*:  185:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+        1:  186:}
+------------------
+_ZN3s2127ControllerTest_RotateZ_TestC2Ev:
+function _ZN3s2127ControllerTest_RotateZ_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  164:TEST(ControllerTest, RotateZ) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateZ_TestD0Ev:
+function _ZN3s2127ControllerTest_RotateZ_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  164:TEST(ControllerTest, RotateZ) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateZ_TestD2Ev:
+function _ZN3s2127ControllerTest_RotateZ_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  164:TEST(ControllerTest, RotateZ) {
+call    0 returned 100%
+------------------
+_ZN3s2127ControllerTest_RotateZ_Test8TestBodyEv:
+function _ZN3s2127ControllerTest_RotateZ_Test8TestBodyEv called 1 returned 100% blocks executed 23%
+        1:  164:TEST(ControllerTest, RotateZ) {
+        1:  165:  Controller controller;
+call    0 returned 100%
+        1:  166:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  167:  controller.RotateZ(90);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  168:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        -:  169:
+       1*:  170:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  171:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  172:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  173:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  174:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  175:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  176:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  177:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  178:  EXPECT_NEAR(vertices[0].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  179:  EXPECT_NEAR(vertices[1].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  180:  EXPECT_NEAR(vertices[2].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  181:  EXPECT_NEAR(vertices[3].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  182:  EXPECT_NEAR(vertices[4].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  183:  EXPECT_NEAR(vertices[5].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  184:  EXPECT_NEAR(vertices[6].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  185:  EXPECT_NEAR(vertices[7].z, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:  186:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:  187:
+        -:  188:
+        4:  189:TEST(ControllerTest, RotateZ1) {
+        1:  190:  Controller controller;
+        1:  191:  controller.FileParsing("cube.obj");
+        1:  192:  controller.RotateX(90);
+        1:  193:  auto vertices = controller.getVertices();
+       1*:  194:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+       1*:  195:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+       1*:  196:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+       1*:  197:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+       1*:  198:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+       1*:  199:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+       1*:  200:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+       1*:  201:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+       1*:  202:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+       1*:  203:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+       1*:  204:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+       1*:  205:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+       1*:  206:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+       1*:  207:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+       1*:  208:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+       1*:  209:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+        1:  210:}
+------------------
+_ZN3s2128ControllerTest_RotateZ1_TestC2Ev:
+function _ZN3s2128ControllerTest_RotateZ1_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  189:TEST(ControllerTest, RotateZ1) {
+call    0 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateZ1_TestD0Ev:
+function _ZN3s2128ControllerTest_RotateZ1_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  189:TEST(ControllerTest, RotateZ1) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateZ1_TestD2Ev:
+function _ZN3s2128ControllerTest_RotateZ1_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  189:TEST(ControllerTest, RotateZ1) {
+call    0 returned 100%
+------------------
+_ZN3s2128ControllerTest_RotateZ1_Test8TestBodyEv:
+function _ZN3s2128ControllerTest_RotateZ1_Test8TestBodyEv called 1 returned 100% blocks executed 23%
+        1:  189:TEST(ControllerTest, RotateZ1) {
+        1:  190:  Controller controller;
+call    0 returned 100%
+        1:  191:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  192:  controller.RotateX(90);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  193:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:  194:  EXPECT_NEAR(vertices[0].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  195:  EXPECT_NEAR(vertices[1].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  196:  EXPECT_NEAR(vertices[2].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  197:  EXPECT_NEAR(vertices[3].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  198:  EXPECT_NEAR(vertices[4].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  199:  EXPECT_NEAR(vertices[5].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  200:  EXPECT_NEAR(vertices[6].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  201:  EXPECT_NEAR(vertices[7].x, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  202:  EXPECT_NEAR(vertices[0].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  203:  EXPECT_NEAR(vertices[1].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  204:  EXPECT_NEAR(vertices[2].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  205:  EXPECT_NEAR(vertices[3].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  206:  EXPECT_NEAR(vertices[4].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  207:  EXPECT_NEAR(vertices[5].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  208:  EXPECT_NEAR(vertices[6].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  209:  EXPECT_NEAR(vertices[7].y, 0.0, 1.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:  210:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        4:  211:TEST(ControllerTest, CenterVTest) {
+        1:  212:  Controller controller;
+        1:  213:  controller.FileParsing("cube.obj");
+        1:  214:  controller.CenterV();
+        1:  215:  auto vertices = controller.getVertices();
+        -:  216:
+       1*:  217:  EXPECT_NEAR(vertices[0].x, 0.0, 0.5);
+       1*:  218:  EXPECT_NEAR(vertices[2].x, 0.0, 0.5);
+        1:  219:}
+------------------
+_ZN3s2131ControllerTest_CenterVTest_TestC2Ev:
+function _ZN3s2131ControllerTest_CenterVTest_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  211:TEST(ControllerTest, CenterVTest) {
+call    0 returned 100%
+------------------
+_ZN3s2131ControllerTest_CenterVTest_TestD0Ev:
+function _ZN3s2131ControllerTest_CenterVTest_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  211:TEST(ControllerTest, CenterVTest) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2131ControllerTest_CenterVTest_TestD2Ev:
+function _ZN3s2131ControllerTest_CenterVTest_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  211:TEST(ControllerTest, CenterVTest) {
+call    0 returned 100%
+------------------
+_ZN3s2131ControllerTest_CenterVTest_Test8TestBodyEv:
+function _ZN3s2131ControllerTest_CenterVTest_Test8TestBodyEv called 1 returned 100% blocks executed 36%
+        1:  211:TEST(ControllerTest, CenterVTest) {
+        1:  212:  Controller controller;
+call    0 returned 100%
+        1:  213:  controller.FileParsing("cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  214:  controller.CenterV();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  215:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        -:  216:
+       1*:  217:  EXPECT_NEAR(vertices[0].x, 0.0, 0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  218:  EXPECT_NEAR(vertices[2].x, 0.0, 0.5);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:  219:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:  220:
+        4:  221:TEST(ControllerTest, MoveXTest) {
+        1:  222:  Controller controller;
+        1:  223:  controller.FileParsing("big_cube.obj");
+        1:  224:  controller.MoveX(1);
+        1:  225:  auto vertices = controller.getVertices();
+       1*:  226:  EXPECT_NEAR(vertices[0].x, -1.5, 3.0);
+       1*:  227:  EXPECT_NEAR(vertices[1].x, 3.5, 3.0);
+       1*:  228:  EXPECT_NEAR(vertices[2].x, 3.5, 3.0);
+       1*:  229:  EXPECT_NEAR(vertices[3].x, -1.5, 3.0);
+       1*:  230:  EXPECT_NEAR(vertices[4].x, -1.5, 3.0);
+       1*:  231:  EXPECT_NEAR(vertices[5].x, 3.5, 3.0);
+       1*:  232:  EXPECT_NEAR(vertices[6].x, 3.5, 3.0);
+       1*:  233:  EXPECT_NEAR(vertices[7].x, -1.5, 3.0);
+        1:  234:}
+------------------
+_ZN3s2129ControllerTest_MoveXTest_TestC2Ev:
+function _ZN3s2129ControllerTest_MoveXTest_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  221:TEST(ControllerTest, MoveXTest) {
+call    0 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveXTest_TestD0Ev:
+function _ZN3s2129ControllerTest_MoveXTest_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  221:TEST(ControllerTest, MoveXTest) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveXTest_TestD2Ev:
+function _ZN3s2129ControllerTest_MoveXTest_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  221:TEST(ControllerTest, MoveXTest) {
+call    0 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveXTest_Test8TestBodyEv:
+function _ZN3s2129ControllerTest_MoveXTest_Test8TestBodyEv called 1 returned 100% blocks executed 25%
+        1:  221:TEST(ControllerTest, MoveXTest) {
+        1:  222:  Controller controller;
+call    0 returned 100%
+        1:  223:  controller.FileParsing("big_cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  224:  controller.MoveX(1);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  225:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       1*:  226:  EXPECT_NEAR(vertices[0].x, -1.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  227:  EXPECT_NEAR(vertices[1].x, 3.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  228:  EXPECT_NEAR(vertices[2].x, 3.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  229:  EXPECT_NEAR(vertices[3].x, -1.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  230:  EXPECT_NEAR(vertices[4].x, -1.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  231:  EXPECT_NEAR(vertices[5].x, 3.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  232:  EXPECT_NEAR(vertices[6].x, 3.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+       1*:  233:  EXPECT_NEAR(vertices[7].x, -1.5, 3.0);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        1:  234:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+------------------
+        -:  235:
+        4:  236:TEST(ControllerTest, MoveYTest) {
+        1:  237:  Controller controller;
+        1:  238:  controller.FileParsing("big_cube.obj");
+        1:  239:  auto initialVertices = controller.getVertices();
+        1:  240:  controller.MoveY(1);
+        1:  241:  auto vertices = controller.getVertices();
+        9:  242:  for (size_t i = 0; i < vertices.size(); ++i) {
+       8*:  243:    EXPECT_NEAR(vertices[i].y, initialVertices[i].y + 1, 0.001);
+        -:  244:  }
+        1:  245:}
+------------------
+_ZN3s2129ControllerTest_MoveYTest_TestC2Ev:
+function _ZN3s2129ControllerTest_MoveYTest_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  236:TEST(ControllerTest, MoveYTest) {
+call    0 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveYTest_TestD0Ev:
+function _ZN3s2129ControllerTest_MoveYTest_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  236:TEST(ControllerTest, MoveYTest) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveYTest_TestD2Ev:
+function _ZN3s2129ControllerTest_MoveYTest_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  236:TEST(ControllerTest, MoveYTest) {
+call    0 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveYTest_Test8TestBodyEv:
+function _ZN3s2129ControllerTest_MoveYTest_Test8TestBodyEv called 1 returned 100% blocks executed 47%
+        1:  236:TEST(ControllerTest, MoveYTest) {
+        1:  237:  Controller controller;
+call    0 returned 100%
+        1:  238:  controller.FileParsing("big_cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  239:  auto initialVertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  240:  controller.MoveY(1);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  241:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        9:  242:  for (size_t i = 0; i < vertices.size(); ++i) {
+branch  0 taken 89%
+branch  1 taken 11% (fallthrough)
+       8*:  243:    EXPECT_NEAR(vertices[i].y, initialVertices[i].y + 1, 0.001);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        -:  244:  }
+        1:  245:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 returned 100%
+call    3 never executed
+call    4 never executed
+call    5 never executed
+------------------
+        -:  246:
+        4:  247:TEST(ControllerTest, MoveZTest) {
+        1:  248:  Controller controller;
+        1:  249:  controller.FileParsing("big_cube.obj");
+        1:  250:  auto initialVertices = controller.getVertices();
+        1:  251:  controller.MoveZ(1);
+        1:  252:  auto vertices = controller.getVertices();
+        9:  253:  for (size_t i = 0; i < vertices.size(); ++i) {
+       8*:  254:    EXPECT_NEAR(vertices[i].z, initialVertices[i].z + 1, 0.001);
+        -:  255:  }
+        1:  256:}
+------------------
+_ZN3s2129ControllerTest_MoveZTest_TestC2Ev:
+function _ZN3s2129ControllerTest_MoveZTest_TestC2Ev called 1 returned 100% blocks executed 100%
+        1:  247:TEST(ControllerTest, MoveZTest) {
+call    0 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveZTest_TestD0Ev:
+function _ZN3s2129ControllerTest_MoveZTest_TestD0Ev called 1 returned 100% blocks executed 100%
+        1:  247:TEST(ControllerTest, MoveZTest) {
+call    0 returned 100%
+call    1 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveZTest_TestD2Ev:
+function _ZN3s2129ControllerTest_MoveZTest_TestD2Ev called 1 returned 100% blocks executed 100%
+        1:  247:TEST(ControllerTest, MoveZTest) {
+call    0 returned 100%
+------------------
+_ZN3s2129ControllerTest_MoveZTest_Test8TestBodyEv:
+function _ZN3s2129ControllerTest_MoveZTest_Test8TestBodyEv called 1 returned 100% blocks executed 47%
+        1:  247:TEST(ControllerTest, MoveZTest) {
+        1:  248:  Controller controller;
+call    0 returned 100%
+        1:  249:  controller.FileParsing("big_cube.obj");
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        1:  250:  auto initialVertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  251:  controller.MoveZ(1);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        1:  252:  auto vertices = controller.getVertices();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        9:  253:  for (size_t i = 0; i < vertices.size(); ++i) {
+branch  0 taken 89%
+branch  1 taken 11% (fallthrough)
+       8*:  254:    EXPECT_NEAR(vertices[i].z, initialVertices[i].z + 1, 0.001);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 0% (fallthrough)
+branch  4 taken 100%
+call    5 never executed
+branch  6 never executed
+branch  7 never executed
+call    8 never executed
+branch  9 never executed
+branch 10 never executed
+call   11 never executed
+branch 12 never executed
+branch 13 never executed
+call   14 never executed
+call   15 never executed
+call   16 returned 100%
+call   17 never executed
+call   18 never executed
+call   19 never executed
+        -:  255:  }
+        1:  256:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 returned 100%
+call    3 never executed
+call    4 never executed
+call    5 never executed
+------------------
+        -:  257:}  // namespace s21
+function main called 1 returned 100% blocks executed 100%
+        1:  258:int main(int argc, char** argv) {
+        1:  259:  testing::InitGoogleTest(&argc, argv);
+call    0 returned 100%
+        1:  260:  return RUN_ALL_TESTS();
+call    0 returned 100%
+        -:  261:}

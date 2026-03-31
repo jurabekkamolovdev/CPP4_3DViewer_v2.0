@@ -1,0 +1,166 @@
+        -:    0:Source:../model/transform.cpp
+        -:    1:#include "../controller/viewer_controller.h"
+        -:    2:
+        -:    3:namespace s21 {
+        -:    4:
+function _ZN3s2110Controller7CenterVEv called 17 returned 100% blocks executed 100%
+       17:    5:void Controller::CenterV() {
+       17:    6:  double min_x = std::numeric_limits<double>::max();
+       17:    7:  double min_y = std::numeric_limits<double>::max();
+       17:    8:  double min_z = std::numeric_limits<double>::max();
+       17:    9:  double max_x = std::numeric_limits<double>::lowest();
+       17:   10:  double max_y = std::numeric_limits<double>::lowest();
+       17:   11:  double max_z = std::numeric_limits<double>::lowest();
+      153:   12:  for (const auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+      136:   13:    min_x = std::min(min_x, v.x);
+      136:   14:    min_y = std::min(min_y, v.y);
+      136:   15:    min_z = std::min(min_z, v.z);
+      136:   16:    max_x = std::max(max_x, v.x);
+      136:   17:    max_y = std::max(max_y, v.y);
+      136:   18:    max_z = std::max(max_z, v.z);
+call    0 returned 100%
+        -:   19:  }
+       17:   20:  float max_dim = std::max({std::abs(max_x), std::abs(max_y), std::abs(max_z)});
+       17:   21:  scale = (max_dim > 1.5f) ? (1.5f / max_dim) : 1.0f;
+branch  0 taken 18% (fallthrough)
+branch  1 taken 82%
+       17:   22:  double cx = min_x + (max_x - min_x) / 2;
+       17:   23:  double cy = min_y + (max_y - min_y) / 2;
+       17:   24:  double cz = min_z + (max_z - min_z) / 2;
+      153:   25:  for (auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+      136:   26:    v.x = (v.x - cx) * scale;
+      136:   27:    v.y = (v.y - cy) * scale;
+      136:   28:    v.z = (v.z - cz) * scale;
+call    0 returned 100%
+        -:   29:  }
+       17:   30:}
+        -:   31:
+function _ZN3s2110Controller5MoveXEd called 2 returned 100% blocks executed 100%
+        2:   32:void Controller::MoveX(double x) {
+       18:   33:  for (auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+       16:   34:    v.x += x;
+call    0 returned 100%
+        -:   35:  }
+        2:   36:}
+        -:   37:
+function _ZN3s2110Controller5MoveYEd called 2 returned 100% blocks executed 100%
+        2:   38:void Controller::MoveY(double y) {
+       18:   39:  for (auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+       16:   40:    v.y += y;
+call    0 returned 100%
+        -:   41:  }
+        2:   42:}
+        -:   43:
+function _ZN3s2110Controller5MoveZEd called 2 returned 100% blocks executed 100%
+        2:   44:void Controller::MoveZ(double z) {
+       18:   45:  for (auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+       16:   46:    v.z += z;
+call    0 returned 100%
+        -:   47:  }
+        2:   48:}
+        -:   49:
+function _ZN3s2110Controller7RotateXEd called 4 returned 100% blocks executed 100%
+        4:   50:void Controller::RotateX(double x) {
+        4:   51:  x = x * M_PI / 180;
+        4:   52:  CalculateCenter();
+call    0 returned 100%
+       36:   53:  for (auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+       32:   54:    double translated_y = v.y - center.y;
+       32:   55:    double translated_z = v.z - center.z;
+        -:   56:
+       32:   57:    double new_y = translated_y * cos(x) - translated_z * sin(x);
+       32:   58:    double new_z = translated_y * sin(x) + translated_z * cos(x);
+        -:   59:
+       32:   60:    v.y = new_y + center.y;
+       32:   61:    v.z = new_z + center.z;
+call    0 returned 100%
+        -:   62:  }
+        4:   63:}
+        -:   64:
+function _ZN3s2110Controller7RotateYEd called 1 returned 100% blocks executed 100%
+        1:   65:void Controller::RotateY(double y) {
+        1:   66:  y = y * M_PI / 180;
+        1:   67:  CalculateCenter();
+call    0 returned 100%
+        9:   68:  for (auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+        8:   69:    double translated_x = v.x - center.x;
+        8:   70:    double translated_z = v.z - center.z;
+        -:   71:
+        8:   72:    double new_x = translated_x * cos(y) + translated_z * sin(y);
+        8:   73:    double new_z = -translated_x * sin(y) + translated_z * cos(y);
+        -:   74:
+        8:   75:    v.x = new_x + center.x;
+        8:   76:    v.z = new_z + center.z;
+call    0 returned 100%
+        -:   77:  }
+        1:   78:}
+        -:   79:
+function _ZN3s2110Controller7RotateZEd called 1 returned 100% blocks executed 100%
+        1:   80:void Controller::RotateZ(double z) {
+        1:   81:  z = z * M_PI / 180;
+        1:   82:  CalculateCenter();
+call    0 returned 100%
+        9:   83:  for (auto& v : verteces) {
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+        8:   84:    double translated_x = v.x - center.x;
+        8:   85:    double translated_y = v.y - center.y;
+        -:   86:
+        8:   87:    double new_x = translated_x * cos(z) - translated_y * sin(z);
+        8:   88:    double new_y = translated_x * sin(z) + translated_y * cos(z);
+        -:   89:
+        8:   90:    v.x = new_x + center.x;
+        8:   91:    v.y = new_y + center.y;
+call    0 returned 100%
+        -:   92:  }
+        1:   93:}
+        -:   94:
+function _ZN3s2110Controller15CalculateCenterEv called 6 returned 100% blocks executed 100%
+        6:   95:void Controller::CalculateCenter()
+        -:   96:{
+       54:   97:  for(const auto& v : verteces){
+call    0 returned 100%
+call    1 returned 100%
+branch  2 taken 89%
+branch  3 taken 11% (fallthrough)
+       48:   98:    center.x += v.x;
+       48:   99:    center.y += v.y;
+       48:  100:    center.z += v.z;
+call    0 returned 100%
+        -:  101:  }
+        6:  102:  center.x /= verteces.size();
+        6:  103:  center.y /= verteces.size();
+        6:  104:  center.z /= verteces.size();
+        6:  105:}
+        -:  106:
+        -:  107:}  // namespace s21

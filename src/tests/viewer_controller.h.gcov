@@ -1,0 +1,56 @@
+        -:    0:Source:../controller/viewer_controller.h
+        -:    1:#ifndef VIEWER_CONTROLLER_H
+        -:    2:#define VIEWER_CONTROLLER_H
+        -:    3:
+        -:    4:#include <algorithm>
+        -:    5:#include <cmath>
+        -:    6:#include <fstream>
+        -:    7:#include <iostream>
+        -:    8:#include <limits>
+        -:    9:#include <sstream>
+        -:   10:#include <string>
+        -:   11:#include <vector>
+        -:   12:
+        -:   13:namespace s21 {
+        -:   14:enum Status { Ok, FileNoOpen, FileEmpty };
+        -:   15:class Controller {
+        -:   16:public:
+        -:   17:    struct Vertex {
+        -:   18:        double x, y, z;
+        -:   19:    };
+        -:   20:    struct Center{
+        -:   21:        double x, y, z;
+        -:   22:    };
+        -:   23:
+        -:   24:    float scale = 0.0;
+function _ZN3s2110ControllerC2Ev called 15 returned 100% blocks executed 100%
+       15:   25:    Controller() = default;
+call    0 returned 100%
+call    1 returned 100%
+function _ZN3s2110ControllerD2Ev called 15 returned 100% blocks executed 100%
+       15:   26:    ~Controller() = default;
+call    0 returned 100%
+call    1 returned 100%
+function _ZN3s2110Controller11getVerticesEv called 16 returned 100% blocks executed 100%
+       16:   27:    std::vector<Vertex>& getVertices() { return verteces; }
+        -:   28:    std::vector<unsigned>& getEdges() { return edges; }
+        -:   29:
+        -:   30:    Status FileParsing(const std::string& InputFile);
+        -:   31:    void CenterV();
+        -:   32:    void ClearData();
+        -:   33:    void MoveX(double x);
+        -:   34:    void MoveY(double y);
+        -:   35:    void MoveZ(double z);
+        -:   36:    void RotateX(double x);
+        -:   37:    void RotateY(double y);
+        -:   38:    void RotateZ(double z);
+        -:   39:    void CalculateCenter();
+        -:   40:
+        -:   41:private:
+        -:   42:    std::vector<Vertex> verteces;
+        -:   43:    std::vector<unsigned> edges;
+        -:   44:    Center center = {0.0, 0.0, 0.0};
+        -:   45:};
+        -:   46:}  // namespace s21
+        -:   47:
+        -:   48:#endif

@@ -1,0 +1,133 @@
+        -:    0:Source:../model/parser.cpp
+        -:    1:#include "../controller/viewer_controller.h"
+        -:    2:namespace s21 {
+function _ZN3s2110Controller11FileParsingERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE called 15 returned 100% blocks executed 78%
+       15:    3:Status Controller::FileParsing(const std::string& InputFile) {
+       15:    4:  ClearData();
+call    0 returned 100%
+       15:    5:  std::ifstream file(InputFile);
+call    0 returned 100%
+       15:    6:  if (!file.is_open()) return FileNoOpen;
+branch  0 taken 100% (fallthrough)
+branch  1 taken 0%
+       15:    7:  std::string line;
+call    0 returned 100%
+      315:    8:  while (std::getline(file, line)) {
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 95%
+branch  4 taken 5% (fallthrough)
+      300:    9:    std::istringstream iss(line);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+      300:   10:    std::string prefix;
+call    0 returned 100%
+      300:   11:    iss >> prefix;
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        -:   12:
+      300:   13:    if (prefix == "v") {
+call    0 returned 100%
+branch  1 taken 40% (fallthrough)
+branch  2 taken 60%
+        -:   14:      Vertex v;
+      120:   15:      iss >> v.x >> v.y >> v.z;
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+branch  7 taken 100% (fallthrough)
+branch  8 taken 0% (throw)
+      120:   16:      verteces.push_back(v);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+      180:   17:    } else if (prefix == "f") {
+call    0 returned 100%
+branch  1 taken 50% (fallthrough)
+branch  2 taken 50%
+       90:   18:      std::string face;
+call    0 returned 100%
+       90:   19:      iss >> face;
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       90:   20:      size_t pos = face.find('/');
+call    0 returned 100%
+       90:   21:      unsigned edge = std::stoi(face.substr(0, pos));
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+        -:   22:      unsigned temp = edge;
+       90:   23:      edges.push_back(edge - 1);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+      360:   24:      while (iss >> face) {
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+branch  3 taken 75%
+branch  4 taken 25% (fallthrough)
+      270:   25:        pos = face.find('/');
+call    0 returned 100%
+      270:   26:        edge = std::stoi(face.substr(0, pos));
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+call    3 returned 100%
+branch  4 taken 100% (fallthrough)
+branch  5 taken 0% (throw)
+call    6 returned 100%
+call    7 never executed
+      270:   27:        edges.push_back(edge - 1);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+      270:   28:        edges.push_back(edge - 1);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        -:   29:      }
+       90:   30:      edges.push_back(temp - 1);
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+       90:   31:    }
+call    0 returned 100%
+call    1 never executed
+      300:   32:  }
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+       15:   33:  CenterV();
+call    0 returned 100%
+branch  1 taken 100% (fallthrough)
+branch  2 taken 0% (throw)
+        -:   34:  return Ok;
+       15:   35:}
+call    0 returned 100%
+call    1 returned 100%
+call    2 never executed
+call    3 never executed
+        -:   36:
+function _ZN3s2110Controller9ClearDataEv called 15 returned 100% blocks executed 100%
+       15:   37:void Controller::ClearData() {
+       15:   38:  verteces.clear();
+call    0 returned 100%
+       15:   39:  edges.clear();
+call    0 returned 100%
+       15:   40:}
+        -:   41:}  // namespace s21
